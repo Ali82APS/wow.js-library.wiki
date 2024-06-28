@@ -1,7 +1,9 @@
  <h1 align="center">AOS</h1>
 
 *___How to setup [AOS](https://michalsnik.github.io/aos/)___*
- <hr> 
+
+<hr>
+ 
  ## 1.add css CDN to `<head>`:
 >```sh
 ><link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
